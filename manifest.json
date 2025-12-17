@@ -1,0 +1,1251 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Avika - Multipurpose eCommerce Elementor Pro Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.1",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/?elementor_library=header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer style 01",
+            "screenshot": "screenshots\/footer-style-01.jpg",
+            "source": "templates\/footer-style-01.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/?elementor_library=footer-style-01",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer style 02",
+            "screenshot": "screenshots\/footer-style-02.jpg",
+            "source": "templates\/footer-style-02.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/footer-style-02-2\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Slider Testimonial Block for page About",
+            "screenshot": "screenshots\/slider-testimonial-block-for-page-about.jpg",
+            "source": "templates\/slider-testimonial-block-for-page-about.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/slider-testimonial-block-for-page-about\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-testimonial",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home 01",
+            "screenshot": "screenshots\/home-01.jpg",
+            "source": "templates\/home-01.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/home-01\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home 02",
+            "screenshot": "screenshots\/home-02.jpg",
+            "source": "templates\/home-02.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/home-02\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Coming Soon",
+            "screenshot": "screenshots\/coming-soon.jpg",
+            "source": "templates\/coming-soon.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Faqs",
+            "screenshot": "screenshots\/our-faqs.jpg",
+            "source": "templates\/our-faqs.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.png",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Shop Page",
+            "screenshot": "screenshots\/shop-page.jpg",
+            "source": "templates\/shop-page.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/?elementor_library=shop-page",
+            "type": "product-archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product-archive",
+                "elementor_pro_conditions": [
+                    "include\/product_archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product Archive\" template for Elementor Pro.",
+                    "This template will display on: All Product Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Shop Details",
+            "screenshot": "screenshots\/shop-details.jpg",
+            "source": "templates\/shop-details.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/?elementor_library=shop-details",
+            "type": "product",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product",
+                "elementor_pro_conditions": [
+                    "include\/product"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product\" template for Elementor Pro.",
+                    "This template will display on: Products."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/blog\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/?elementor_library=single-blog",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Post Archive",
+            "screenshot": "screenshots\/post-archive.jpg",
+            "source": "templates\/post-archive.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/?elementor_library=post-archive",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/themesflat.co\/avikakit\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.16.4",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.16.2",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.9.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Themesflat Addons For Elementor",
+            "version": "2.0.6",
+            "file": "themesflat-addons-for-elementor\/themesflat-addons-for-elementor.php",
+            "author": "Themesflat"
+        },
+        {
+            "name": "WooCommerce",
+            "version": "8.1.1",
+            "file": "woocommerce\/woocommerce.php",
+            "author": "Automattic"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo-inner-page.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/logo-inner-page.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 1327,
+            "dimensions": [
+                110,
+                32
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-akiva-03.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/logo-akiva-03.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer-style-01.json",
+                    "name": "Footer style 01"
+                },
+                {
+                    "source": "templates\/footer-style-02.json",
+                    "name": "Footer style 02"
+                }
+            ],
+            "filesize": 1315,
+            "dimensions": [
+                110,
+                32
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "img_person_slide_Home01-PKG2MW6.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_person_slide_Home01-PKG2MW6.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 401278,
+            "dimensions": [
+                419,
+                670
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PKG2MW6"
+        },
+        {
+            "filename": "img_person_slide_Home01-P4TW4C4.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_person_slide_Home01-P4TW4C4.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 312084,
+            "dimensions": [
+                419,
+                670
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P4TW4C4"
+        },
+        {
+            "filename": "img_winter_Home01-Z5NMRLD.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_winter_Home01-Z5NMRLD.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 62663,
+            "dimensions": [
+                370,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Z5NMRLD"
+        },
+        {
+            "filename": "img_winter_Home01-PU9DAMW.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_winter_Home01-PU9DAMW.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 46697,
+            "dimensions": [
+                370,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PU9DAMW"
+        },
+        {
+            "filename": "img_winter_Home01-A24RN5Y.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_winter_Home01-A24RN5Y.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 60971,
+            "dimensions": [
+                370,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-A24RN5Y"
+        },
+        {
+            "filename": "img_bg_lookbook_Home01-GQBVGYQ.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bg_lookbook_Home01-GQBVGYQ.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 169409,
+            "dimensions": [
+                960,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GQBVGYQ"
+        },
+        {
+            "filename": "img_lookbook-PEDJCA6.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_lookbook-PEDJCA6.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 129646,
+            "dimensions": [
+                281,
+                308
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PEDJCA6"
+        },
+        {
+            "filename": "icon-fly-01.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/icon-fly-01.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 2544,
+            "dimensions": [
+                64,
+                57
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "black_loan-16.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/black_loan-16.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                },
+                {
+                    "source": "templates\/shop-page.json",
+                    "name": "Shop Page"
+                },
+                {
+                    "source": "templates\/shop-details.json",
+                    "name": "Shop Details"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/post-archive.json",
+                    "name": "Post Archive"
+                }
+            ],
+            "filesize": 953,
+            "dimensions": [
+                33,
+                29
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "black_liquidity-22.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/black_liquidity-22.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                },
+                {
+                    "source": "templates\/shop-page.json",
+                    "name": "Shop Page"
+                },
+                {
+                    "source": "templates\/shop-details.json",
+                    "name": "Shop Details"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/post-archive.json",
+                    "name": "Post Archive"
+                }
+            ],
+            "filesize": 1226,
+            "dimensions": [
+                31,
+                32
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "black_credit-card.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/black_credit-card.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                },
+                {
+                    "source": "templates\/shop-page.json",
+                    "name": "Shop Page"
+                },
+                {
+                    "source": "templates\/shop-details.json",
+                    "name": "Shop Details"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/post-archive.json",
+                    "name": "Post Archive"
+                }
+            ],
+            "filesize": 408,
+            "dimensions": [
+                32,
+                21
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "black_support-14.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/black_support-14.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                },
+                {
+                    "source": "templates\/shop-page.json",
+                    "name": "Shop Page"
+                },
+                {
+                    "source": "templates\/shop-details.json",
+                    "name": "Shop Details"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/post-archive.json",
+                    "name": "Post Archive"
+                }
+            ],
+            "filesize": 934,
+            "dimensions": [
+                37,
+                30
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "img_sweater_Home-298MZUT-1.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_sweater_Home-298MZUT-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 185207,
+            "dimensions": [
+                330,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-298MZUT"
+        },
+        {
+            "filename": "img_sweater_Home02-9UU5U3B.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_sweater_Home02-9UU5U3B.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 56736,
+            "dimensions": [
+                330,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-9UU5U3B"
+        },
+        {
+            "filename": "img-weather-PNL67M5.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img-weather-PNL67M5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 37427,
+            "dimensions": [
+                550,
+                270
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PNL67M5"
+        },
+        {
+            "filename": "img-weather-P9W5JUF.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img-weather-P9W5JUF.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 31232,
+            "dimensions": [
+                550,
+                270
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-"
+        },
+        {
+            "filename": "img_bundle_Home02-JBECT4P.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bundle_Home02-JBECT4P.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 47719,
+            "dimensions": [
+                330,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-JBECT4P"
+        },
+        {
+            "filename": "img_bundle_Home02-PLBHAXA.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bundle_Home02-PLBHAXA.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 58629,
+            "dimensions": [
+                330,
+                470
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PLBHAXA"
+        },
+        {
+            "filename": "img_bundle_Home02-P2NVLAK.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bundle_Home02-P2NVLAK.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 33536,
+            "dimensions": [
+                550,
+                270
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P2NVLAK"
+        },
+        {
+            "filename": "img_bundle_Home02-PP3LQCV.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bundle_Home02-PP3LQCV.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 24574,
+            "dimensions": [
+                550,
+                270
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PP3LQCV"
+        },
+        {
+            "filename": "inner-page-bg.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/inner-page-bg.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 372800,
+            "dimensions": [
+                1920,
+                330
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/"
+        },
+        {
+            "filename": "img_About-8U3XBRE.jpgjpg.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_About-8U3XBRE.jpgjpg.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 55138,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8U3XBRE"
+        },
+        {
+            "filename": "img_About-6NBAW27.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_About-6NBAW27.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 50200,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6NBAW27"
+        },
+        {
+            "filename": "img_About-W6UGXVY.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_About-W6UGXVY.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 69916,
+            "dimensions": [
+                370,
+                370
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-W6UGXVY"
+        },
+        {
+            "filename": "icon-consulation-01.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/icon-consulation-01.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 1740,
+            "dimensions": [
+                60,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "icon-touch.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/icon-touch.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 1808,
+            "dimensions": [
+                51,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "icon-convnience.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/icon-convnience.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 2464,
+            "dimensions": [
+                60,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "icon-global.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/icon-global.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 2897,
+            "dimensions": [
+                53,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        },
+        {
+            "filename": "img_bg_testimonial_About-J4EBTLM.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bg_testimonial_About-J4EBTLM.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 246681,
+            "dimensions": [
+                1920,
+                490
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-J4EBTLM"
+        },
+        {
+            "filename": "partner-01.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-01.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 4032,
+            "dimensions": [
+                87,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "partner-02.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-02.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 4564,
+            "dimensions": [
+                81,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "partner-03.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-03.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 3975,
+            "dimensions": [
+                83,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "partner-04.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-04.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 4595,
+            "dimensions": [
+                90,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "partner-05.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-05.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 6324,
+            "dimensions": [
+                98,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "partner-06.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-06.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 4988,
+            "dimensions": [
+                82,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "partner-07.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/partner-07.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-faqs.json",
+                    "name": "Our Faqs"
+                }
+            ],
+            "filesize": 5014,
+            "dimensions": [
+                85,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "img_bg_commingsoon-486Z9NG.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bg_commingsoon-486Z9NG.jpg",
+            "templates": [
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming Soon"
+                }
+            ],
+            "filesize": 507656,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-486Z9NG"
+        },
+        {
+            "filename": "img_bg_blog-unsplash.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/img_bg_blog-unsplash.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/post-archive.json",
+                    "name": "Post Archive"
+                }
+            ],
+            "filesize": 26502,
+            "dimensions": [
+                1920,
+                230
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/"
+        },
+        {
+            "filename": "inner-bg-blog.jpg",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/inner-bg-blog.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 87915,
+            "dimensions": [
+                1920,
+                230
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/"
+        },
+        {
+            "filename": "icon-home-01.png",
+            "thumbnail_url": "https:\/\/themesflat.co\/avikakit\/wp-content\/uploads\/2023\/03\/icon-home-01.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 1260,
+            "dimensions": [
+                52,
+                45
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.flaticon.com\/"
+        }
+    ]
+}
